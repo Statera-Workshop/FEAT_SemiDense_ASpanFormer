@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_aspanformer_model.pth",
+      "run": "fm_aspanformer",
+      "sha256": "b3a66407ac965cb7c54f6c17684b43f76645d257ecefefed8f1977159efff50d",
+      "mb": 4.4
+    }
+  ]
+}
