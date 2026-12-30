@@ -1,0 +1,31 @@
+{
+  "model": "fm_aspanformer_s781",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "cells_within_3px",
+  "value": 0.9936565160751343,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 19:41:54",
+  "extra": {
+    "params": 1092023,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 19.3,
+    "peak_vram_gb": 2.25,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 3.586409285068512,
+  "last10_loss": 1.7147367054224014,
+  "steps": 6000,
+  "gpu_h": 0.321,
+  "end": "2026-12-30 20:01:10"
+}
