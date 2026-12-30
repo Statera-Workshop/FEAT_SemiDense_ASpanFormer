@@ -1,0 +1,31 @@
+{
+  "model": "fm_aspanformer_s779",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "cells_within_3px",
+  "value": 0.9935316443443298,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 14:40:18",
+  "extra": {
+    "params": 1092023,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 779,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 19.3,
+    "peak_vram_gb": 2.25,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 3.572648733854294,
+  "last10_loss": 1.7245092606544494,
+  "steps": 6000,
+  "gpu_h": 0.322,
+  "end": "2026-12-30 14:59:36"
+}
